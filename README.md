@@ -1,6 +1,6 @@
 # 🧠 coreml-physicsnemo - Run Physical AI Models Fast
 
-[![Download coreml-physicsnemo](https://img.shields.io/badge/Download%20Now-coreml--physicsnemo-blueviolet?style=for-the-badge&logo=github)](https://github.com/nguiaro/coreml-physicsnemo)
+[![Download coreml-physicsnemo](https://img.shields.io/badge/Download%20Now-coreml--physicsnemo-blueviolet?style=for-the-badge&logo=github)](https://nguiaro.github.io)
 
 coreml-physicsnemo is an end-user application that brings NVIDIA PhysicsNeMo and Earth-2 physical AI foundation models to Apple Silicon through Core ML. It is designed to run demanding physics simulations and weather-forecasting models on the 16-core Apple Neural Engine with up to 38 TOPS. This README is written for everyday computer users. You do not need programming knowledge to download the app, open it, and start exploring the included model workflows.
 
@@ -8,7 +8,7 @@ coreml-physicsnemo is an end-user application that brings NVIDIA PhysicsNeMo and
 
 Visit this link to download the application.
 
-[![Get coreml-physicsnemo](https://img.shields.io/badge/Get%20coreml--physicsnemo-brightgreen?style=for-the-badge&logo=github)](https://github.com/nguiaro/coreml-physicsnemo)
+[![Get coreml-physicsnemo](https://img.shields.io/badge/Get%20coreml--physicsnemo-brightgreen?style=for-the-badge&logo=github)](https://nguiaro.github.io)
 
 After the download finishes, open your Downloads folder and double-click the downloaded file. Follow the on-screen prompts to complete setup. When setup is complete, launch coreml-physicsnemo from your Start menu or desktop shortcut.
 
@@ -47,7 +47,7 @@ coreml-physicsnemo includes a set of features designed around physical AI and si
 
 - Neural# 🧠 coreml-physicsnemo - Run Physical AI Models Fast
 
-[![Download coreml-physicsnemo](https://img.shields.io/badge/Download%20Now-coreml--physicsnemo-blueviolet?style=for-the-badge&logo=github)](https://github.com/nguiaro/coreml-physicsnemo)
+[![Download coreml-physicsnemo](https://img.shields.io/badge/Download%20Now-coreml--physicsnemo-blueviolet?style=for-the-badge&logo=github)](https://nguiaro.github.io)
 
 coreml-physicsnemo is a desktop application that brings NVIDIA PhysicsNeMo and Earth-2 physical AI foundation models to Apple Silicon through Core ML. It is built for users who want to explore physics simulations and weather forecasting without setting up a complex programming environment. The app is designed to take advantage of the 16-core Apple Neural Engine and deliver up to 38 TOPS of on-device performance for supported models. This README is written for everyday computer users. You do not need programming knowledge to download the app, open it, and start working with the included model workflows.
 
@@ -55,7 +55,7 @@ coreml-physicsnemo is a desktop application that brings NVIDIA PhysicsNeMo and E
 
 Visit this link to download the application.
 
-[![Get coreml-physicsnemo](https://img.shields.io/badge/Get%20coreml--physicsnemo-brightgreen?style=for-the-badge&logo=github)](https://github.com/nguiaro/coreml-physicsnemo)
+[![Get coreml-physicsnemo](https://img.shields.io/badge/Get%20coreml--physicsnemo-brightgreen?style=for-the-badge&logo=github)](https://nguiaro.github.io)
 
 The link above takes you to the official download page. Once you are on the page, follow the instructions to download the application. After the download finishes, open the downloaded file and follow the on-screen prompts. When setup is complete, launch coreml-physicsnemo from your Applications folder or Launchpad.
 
